@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-time Face Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Real-time Face Detection</h1>
+        
+        <div class="main-content">
+            <!-- Area Kamera -->
+            <div class="camera-section">
+                <div class="video-container">
+                    <video id="video" autoplay muted playsinline></video>
+                    <canvas id="canvas"></canvas>
+                    <div id="overlay-container"></div>
+                </div>
+                <div class="controls">
+                    <button id="start-btn">Mulai Deteksi</button>
+                    <button id="stop-btn">Berhenti</button>
+                </div>
+            </div>
+            
+            <!-- Area Preview Gambar -->
+            <div class="preview-section">
+                <div class="preview-container">
+                    <div class="preview-title">Preview Gambar</div>
+                    <div class="preview-image-container">
+                        <img id="preview-image" src="" alt="Preview Gambar">
+                    </div>
+                </div>
+                <div class="status">
+                    <p>Status: <span id="status">Menunggu...</span></p>
+                    <p>Kondisi: <span id="conditions">Tidak terdeteksi</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MediaPipe dari CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js" crossorigin="anonymous"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
